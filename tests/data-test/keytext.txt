@@ -15,3 +15,4 @@ Git push <remote name> <branch name>
 Khi làm ở công ty có một nhánh của công ty giờ mình cần lấy code của nhánh đó về làm remote xong thì đẩy về nhánh công ty để không bị ảnh hưởng
 Cú pháp: git remote add personal https://github.com/nhquan25/k18-practice-personal.git
 Đẩy nhánh của mình lên một bản remote
+4.Git pull tên nhánh pull về
