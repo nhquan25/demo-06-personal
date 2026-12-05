@@ -1,0 +1,10 @@
+// 
+1. Git clone:
+Khi chúng ta ở công ty hoặc ở nhà mà chúng ta muốn tải code về
+-Clone là hành động lấy code từ 1 repo đã có sẵn về máy tính cá nhân
++ Repo public và private
+Git clone <Url:link repo> hoặc Git clone <Url> Tên_mới
++ cd .. là câu lệnh đi ra 1 lv
++ cd newfolder vào
++ cd +gõ vài ký tự đầu + tab
+2. Git Push
